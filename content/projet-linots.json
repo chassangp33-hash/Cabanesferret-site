@@ -1,0 +1,66 @@
+{
+  "s1": {
+    "afficher": true,
+    "fond": "",
+    "t1": "← Toutes les réalisations",
+    "t2": "Bassin d’Arcachon · Transformation · Aménagement extérieur",
+    "t3": "Projet Linots. <span style=\"font-style: italic;\">Du garage à la cabane.</span>"
+  },
+  "s2": {
+    "afficher": true,
+    "fond": "",
+    "photo1": "img/linots_hero.jpg"
+  },
+  "s3": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Un ancien garage, transformé en cabane au fond du jardin, avec une piscine.",
+    "t2": "[Détails : la demande du client, les matériaux, les choix techniques et décoratifs. Informations à venir.]",
+    "t3": "Lieu",
+    "t4": "Bassin d’Arcachon",
+    "t5": "Mission",
+    "t6": "Transformation d’un garage en cabane",
+    "t7": "Surface",
+    "t8": "30m2",
+    "t9": "Durée",
+    "t10": "2 mois"
+  },
+  "s4": {
+    "afficher": true,
+    "fond": "",
+    "photo1": "img/linots_piscine.jpg",
+    "photo2": "img/linots_transats.jpg",
+    "photo3": "img/linots_facade.jpg",
+    "photo4": "img/linots_terrasse.jpg"
+  },
+  "s5": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Avant · après",
+    "t2": "Le garage, le chantier, la cabane.",
+    "t3": "Avant",
+    "t4": "Chantier",
+    "t5": "Après",
+    "photo1": "img/linots_avant_garage.jpg",
+    "photo2": "img/linots_chantier.jpg",
+    "photo3": "img/linots_piscine.jpg"
+  },
+  "s6": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Projet suivant",
+    "t2": "Projet Saint-Saëns →"
+  },
+  "s7": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Projet suivant",
+    "t2": "Projet Saint-Saëns →"
+  },
+  "s8": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Une maison à rénover ? Parlons-en.",
+    "t2": "Parlons de votre projet"
+  }
+}

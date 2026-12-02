@@ -1,0 +1,69 @@
+{
+  "s1": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Qui suis-je",
+    "t2": "Stéphane Chassang",
+    "t3": "Entrepreneur depuis 1994, passionné de bois depuis toujours. Je conçois, fais construire et habille des maisons où la matière reste vraie.",
+    "photo1": ""
+  },
+  "s2": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Le bois, avant tout",
+    "t2": "« J’ai toujours aimé le bois. J’ai toujours été bricoleur. Je fabriquais déjà des meubles. <span style=\"font-style: italic;\">C’est un formidable matériau.</span> »",
+    "t3": "Maisons & Bois",
+    "t4": "Ce goût du bois et du travail bien fait guide chaque projet : des maisons simples, sans artifice, où le luxe se devine plus qu’il ne se montre."
+  },
+  "s3": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Mon parcours",
+    "t2": "1994",
+    "t3": "Entrepreneur",
+    "t4": "Création de ma première entreprise.",
+    "t5": "Agencement",
+    "t6": "Une entreprise d’agencement bois",
+    "t7": "Le métier du sur-mesure : dessiner, fabriquer et poser des aménagements en bois.",
+    "t8": "2015",
+    "t9": "Construire des maisons de A à Z",
+    "t10": "Création de Wood Side, une structure à taille humaine pour construire des maisons en bois de A à Z.",
+    "t11": "Aujourd’hui",
+    "t12": "Cabanes Ferret",
+    "t13": "Rénovation de maisons anciennes, agrandissement, aménagement et conseil déco, à Bordeaux et sur le Bassin d’Arcachon, avec une équipe d’artisans en place."
+  },
+  "s4": {
+    "afficher": true,
+    "fond": "",
+    "t1": "À taille humaine",
+    "t2": "« C’est une petite structure que je veux à taille humaine. »",
+    "t3": "Un seul interlocuteur, qui connaît votre maison et votre projet.",
+    "t4": "La matière vraie",
+    "t5": "« Tous les bois sont naturels et sans traitement. On le laisse vieillir naturellement. »",
+    "t6": "Des matériaux choisis pour durer et bien vieillir.",
+    "t7": "Une équipe en place",
+    "t8": "Des artisans de confiance, réunis projet après projet.",
+    "t9": "[Présentation de l’équipe à compléter : métiers, noms, photos]"
+  },
+  "s5": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Mes plus grands projets",
+    "t2": "Bassin d’Arcachon · 200 m²",
+    "t3": "Projet Pinsons",
+    "t4": "Bordeaux",
+    "t5": "Projet Monneron",
+    "t6": "Bordeaux",
+    "t7": "Projet Saint-Saëns",
+    "photo1": "img/pinsons_j_maison.jpg",
+    "photo2": "",
+    "photo3": ""
+  },
+  "s6": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Rencontrons-nous sur place.",
+    "t2": "06 99 48 34 24",
+    "t3": "Parlons de votre projet"
+  }
+}

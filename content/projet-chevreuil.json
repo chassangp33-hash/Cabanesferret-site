@@ -1,0 +1,48 @@
+{
+  "s1": {
+    "afficher": true,
+    "fond": "",
+    "t1": "← Toutes les réalisations",
+    "t2": "Bassin d’Arcachon · Projet en cours · [Type de travaux à compléter]",
+    "t3": "Projet Chevreuil."
+  },
+  "s2": {
+    "afficher": true,
+    "fond": "",
+    "t1": "La maison avant travaux",
+    "photo1": "img/chevreuil_5.jpg"
+  },
+  "s3": {
+    "afficher": true,
+    "fond": "",
+    "t1": "[Présentation du projet : la maison, la demande du client, ce qui a été fait.]",
+    "t2": "[Détails : matériaux, contraintes, choix techniques et décoratifs. Informations à venir.]",
+    "t3": "Lieu",
+    "t4": "Bassin d’Arcachon",
+    "t5": "Surface",
+    "t6": "[à compléter]",
+    "t7": "Mission",
+    "t8": "[à compléter]",
+    "t9": "Durée",
+    "t10": "[à compléter]"
+  },
+  "s4": {
+    "afficher": true,
+    "fond": "",
+    "photo1": "img/chevreuil_3.jpg",
+    "photo2": "img/chevreuil_4.jpg",
+    "photo3": "img/chevreuil_1.jpg"
+  },
+  "s5": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Projet suivant",
+    "t2": "Projet Linots →"
+  },
+  "s6": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Une maison à rénover ? Parlons-en.",
+    "t2": "Parlons de votre projet"
+  }
+}

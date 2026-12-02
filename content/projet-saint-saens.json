@@ -1,0 +1,47 @@
+{
+  "s1": {
+    "afficher": true,
+    "fond": "",
+    "t1": "← Toutes les réalisations",
+    "t2": "Bordeaux · [Type de travaux à compléter]",
+    "t3": "Projet Saint-Saëns."
+  },
+  "s2": {
+    "afficher": true,
+    "fond": "",
+    "photo1": ""
+  },
+  "s3": {
+    "afficher": true,
+    "fond": "",
+    "t1": "[Présentation du projet : la maison, la demande du client, ce qui a été fait.]",
+    "t2": "[Détails : matériaux, contraintes, choix techniques et décoratifs. Informations à venir.]",
+    "t3": "Lieu",
+    "t4": "Bordeaux",
+    "t5": "Surface",
+    "t6": "[à compléter]",
+    "t7": "Mission",
+    "t8": "[à compléter]",
+    "t9": "Durée",
+    "t10": "[à compléter]"
+  },
+  "s4": {
+    "afficher": true,
+    "fond": "",
+    "photo1": "",
+    "photo2": "",
+    "photo3": ""
+  },
+  "s5": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Projet suivant",
+    "t2": "Projet Pinsons →"
+  },
+  "s6": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Une maison à rénover ? Parlons-en.",
+    "t2": "Parlons de votre projet"
+  }
+}

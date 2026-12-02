@@ -1,0 +1,69 @@
+{
+  "s1": {
+    "afficher": true,
+    "fond": "",
+    "t1": "L’accompagnement",
+    "t2": "De la première idée <span style=\"font-style: italic;\">à la remise des clés.</span>",
+    "t3": "Un seul interlocuteur pour concevoir, faire construire et habiller votre maison. Vous savez toujours où en est votre projet, et pourquoi."
+  },
+  "s2": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Temps 1",
+    "t2": "Concevoir",
+    "t3": "Écoute de vos envies et étude de faisabilité",
+    "t4": "Visite du lieu, écoute de vos envies, de vos usages et de votre budget. Nous vérifions ce qui est possible : règles d’urbanisme, état de la maison, contraintes techniques.",
+    "t5": "Proposition de plusieurs idées",
+    "t6": "Plusieurs pistes d’aménagement, pour comparer et choisir en connaissance de cause. Vous gardez la main sur chaque décision.",
+    "t7": "Dessins et vues 3D",
+    "t8": "Plans et vues en trois dimensions pour se projeter avant de lancer les travaux, et ajuster ce qui doit l’être.",
+    "t9": "Dépôt du permis de construire",
+    "t10": "Constitution et dépôt du dossier d’autorisation adapté à votre projet, puis suivi jusqu’à son obtention."
+  },
+  "s3": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Temps 2",
+    "t2": "Construire <span style=\"font-style: italic; font-weight: 200;\">· la maîtrise d’œuvre</span>",
+    "t3": "Demandes de chiffrage aux artisans",
+    "t4": "Consultation des artisans, comparaison des devis et conseils pour arbitrer, avec une équipe d’entreprises que nous connaissons.",
+    "t5": "Suivi de chantier",
+    "t6": "Coordination des corps de métier, visites régulières, respect du planning et du budget. Vous avez un seul numéro à appeler.",
+    "t7": "Livraison",
+    "t8": "Réception des travaux à vos côtés et suivi des derniers ajustements jusqu’à ce que tout soit en ordre."
+  },
+  "s4": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Temps 3 · si vous le souhaitez",
+    "t2": "Habiller",
+    "t3": "Conseils déco",
+    "t4": "Matières, couleurs, mobilier, luminaires, textiles : habiller la maison jusqu’au dernier détail, dans le même esprit que l’architecture."
+  },
+  "s5": {
+    "afficher": true,
+    "fond": "",
+    "photo1": "img/pinsons_k_cheminee.jpg",
+    "photo2": "img/pinsons_k_chambre2.jpg"
+  },
+  "s6": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Un seul interlocuteur",
+    "t2": "Moins d’intermédiaires, plus de clarté.",
+    "t3": "Vous échangez avec la même personne du premier rendez-vous à la livraison.",
+    "t4": "Tous les budgets",
+    "t5": "Du plus petit au plus ambitieux.",
+    "t6": "Un aménagement ponctuel comme une réhabilitation complète : le projet s’adapte à votre budget, au plus juste coût.",
+    "t7": "À la carte",
+    "t8": "Tout ou partie de l’accompagnement.",
+    "t9": "De l’étude seule à la mission complète, vous choisissez les étapes dont vous avez besoin."
+  },
+  "s7": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Commençons par une visite.",
+    "t2": "06 99 48 34 24",
+    "t3": "Parlons de votre projet"
+  }
+}

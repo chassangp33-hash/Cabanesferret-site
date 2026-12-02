@@ -1,0 +1,41 @@
+{
+  "s1": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Bassin d’Arcachon",
+    "t2": "Projet Pinsons",
+    "t3": "Bassin d’Arcachon",
+    "t4": "Projet Pinsons",
+    "t5": "Bassin d’Arcachon",
+    "t6": "Projet Linots",
+    "t7": "Bassin d’Arcachon · Avant travaux",
+    "t8": "Projet Chevreuil",
+    "photo1": "img/pinsons_hero.jpg",
+    "photo2": "img/pinsons_k_salon_large.jpg",
+    "photo3": "img/linots_hero.jpg",
+    "photo4": "img/chevreuil_5.jpg"
+  },
+  "s2": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Bordeaux · Bassin d’Arcachon",
+    "t2": "Nous rénovons, agrandissons et aménageons les maisons anciennes, du Bassin d’Arcachon à Bordeaux. Un seul interlocuteur, de l’étude à la livraison, <em>pour tous les budgets.</em>",
+    "t3": "L’accompagnement",
+    "t4": "Qui suis-je"
+  },
+  "s3": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Réalisations",
+    "t2": "Tous les projets →",
+    "t3": "Bassin d’Arcachon",
+    "t4": "Projet Pinsons",
+    "t5": "Bordeaux",
+    "t6": "Projet Monneron",
+    "t7": "Bassin d’Arcachon · En cours",
+    "t8": "Projet Chevreuil",
+    "photo1": "img/pinsons_j_maison.jpg",
+    "photo2": "img/chevreuil_1.jpg",
+    "photo3": ""
+  }
+}

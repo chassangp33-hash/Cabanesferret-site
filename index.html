@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="fr" class="seuil"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cabanes Ferret · Rénovation, agrandissement, aménagement · Bordeaux &amp; Bassin d’Arcachon</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon_32.png">
+<link rel="apple-touch-icon" href="img/favicon_180.png">
+<link rel="stylesheet" href="site.css">
+<style>
+/* ACCUEIL */
+.slider{position:relative;height:calc(100vh - 89px);min-height:560px;background:#4E5756;overflow:hidden;color:#FBF8F3}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .9s ease;visibility:hidden}
+.slide.on{opacity:1;visibility:visible}
+.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.slide .shade{position:absolute;left:0;right:0;bottom:0;height:320px;background:linear-gradient(to top,rgba(30,22,16,.62),rgba(30,22,16,0))}
+.slide .ph{width:100%;height:100%;background:#4E5756;display:flex;align-items:center;justify-content:center}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:0 40px 38px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.cap h2{font-family:'Newsreader',serif;font-weight:200;font-size:56px;line-height:1.02;margin:8px 0 0;letter-spacing:-.02em}
+.ctrl{display:flex;align-items:center;gap:18px}
+.ctrl button{width:48px;height:48px;border:1px solid #FBF8F3;background:transparent;color:#FBF8F3;cursor:pointer;font-size:20px;line-height:1}
+.ctrl button:hover{background:#FBF8F3;color:#4A2F22}
+.count{font-family:'Jost',sans-serif;font-weight:400;font-size:14px;letter-spacing:.2em;min-width:56px;text-align:center}
+.intro{padding:110px 0}
+.intro p.big{font-family:'Newsreader',serif;font-weight:200;font-size:40px;line-height:1.3;margin:0;max-width:980px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.pc{display:flex;flex-direction:column;gap:14px;color:#4A2F22;text-decoration:none}
+.pc img,.pc .ph2{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.pc .ph2{background:#D9C7AA;display:flex;align-items:center;justify-content:center}
+.pc:hover h3{color:#A94F35}
+@media (max-width:900px){
+ .slider{height:78vh;min-height:460px}
+ .cap{padding:0 22px 26px}
+ .slide .cap{padding-bottom:96px}
+ .cap h2{font-size:34px}
+ .intro{padding:70px 0}
+ .intro p.big{font-size:28px}
+ .grid3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:22px;gap:16px;margin:0 -22px;padding:0 22px 6px}
+ .grid3 .pc{flex:0 0 78%;scroll-snap-align:start}
+}
+
+/* ÉCRAN D'ENTRÉE */
+html.seuil,html.seuil body{overflow:hidden}
+.entree{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px;color:#fff;background:#4E5756;perspective:2000px}
+.entree video,.entree .fond{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.entree .fond{background:url(img/poster_pins.jpg) center/cover}
+.entree .voile{position:absolute;inset:0;background:#1F2423;opacity:.42}
+.entree .logo{position:relative;width:min(640px,84vw);height:auto;opacity:0;transform:translateY(10px);animation:monte 1.4s .3s ease forwards}
+.entrer{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 48px;border:1px solid #fff;background:transparent;color:#fff;cursor:pointer;font-family:'Jost',sans-serif;font-weight:400;font-size:13px;letter-spacing:.42em;text-indent:.42em;text-transform:uppercase;opacity:0;animation:monte 1s 1.3s ease forwards;transition:background .3s,color .3s}
+.entrer:hover,.entrer:focus-visible{background:#fff;color:#4A2F22;outline:none}
+@keyframes monte{to{opacity:1;transform:none}}
+.fixe video{display:none}.fixe .fond{animation:approche 22s ease-in-out infinite alternate}
+@keyframes approche{from{transform:scale(1)}to{transform:scale(1.14)}}
+.entree.efface .logo,.entree.efface .entrer{animation:none;opacity:0;transition:opacity .45s}
+.entree.ouvre{background:transparent}
+.entree.ouvre>*:not(.battant){display:none}
+.battant{position:absolute;top:0;bottom:0;width:50%;overflow:hidden;backface-visibility:hidden;transition:transform 1.6s cubic-bezier(.65,0,.25,1)}
+.battant canvas{position:absolute;top:0;height:100%;width:200%}
+.battant.g{left:0;transform-origin:left center}.battant.g canvas{left:0}
+.battant.d{right:0;transform-origin:right center}.battant.d canvas{right:0}
+.entree.ouvre.go .battant.g{transform:rotateY(100deg)}
+.entree.ouvre.go .battant.d{transform:rotateY(-100deg)}
+html.seuil .cf{transform:scale(1.05);transform-origin:50% 40%}
+html.entre .cf{transform:none;transition:transform 1.6s cubic-bezier(.3,0,.2,1)}
+@media (prefers-reduced-motion:reduce){.entree .logo,.entrer{animation:none;opacity:1;transform:none}}
+</style>
+
+<script>document.documentElement.classList.add("cf-att");setTimeout(function(){document.documentElement.classList.remove("cf-att")},2500)</script>
+<style>html.cf-att .cf{visibility:hidden}</style>
+</head>
+<body>
+<div class="entree" id="entree" role="dialog" aria-label="Bienvenue">
+<div class="fond"></div>
+<video autoplay="" muted="" loop="" playsinline="" preload="auto" poster="img/poster_pins.jpg" aria-hidden="true"><source src="video/pins.mp4" type="video/mp4"></video>
+<div class="voile"></div>
+<img class="logo" src="img/logo_blanc.svg" alt="Cabanes Ferret · Maîtrise d’œuvre, conception, décoration">
+<button type="button" class="entrer">Entrer</button>
+</div>
+<div class="cf">
+
+<header class="top">
+<div class="wrap bar">
+<a href="accueil.html" class="brand" aria-label="Cabanes Ferret, accueil"><img src="img/logo_marron.svg" alt="Cabanes Ferret"></a>
+<button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+<nav id="menu" class="nav" aria-label="Menu principal">
+<a href="realisations.html" data-cms="commun.menu-realisations">Réalisations</a>
+<a href="accompagnement.html" data-cms="commun.menu-l-accompagnement">L’accompagnement</a>
+<a href="qui-suis-je.html" data-cms="commun.menu-qui-suis-je">Qui suis-je</a>
+<a href="contact.html" class="btn dark" data-cms="commun.menu-contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<!-- 1 · LES PROJETS EN GRAND -->
+<section class="slider" aria-roledescription="carrousel" aria-label="Réalisations" data-cms-sec="s1">
+<div class="slide on" data-i="0">
+<img src="img/pinsons_hero.jpg" alt="Projet Pinsons : la maison en Douglas et sa piscine au crépuscule" data-cms-img="s1.photo1">
+<div class="shade"></div>
+<div class="cap"><a href="projet-pinsons.html" style="color:#FBF8F3;text-decoration:none"><p class="eyebrow" data-cms="s1.t1">Bassin d’Arcachon</p><h2 data-cms="s1.t2">Projet Pinsons</h2></a></div>
+</div>
+<div class="slide" data-i="1">
+<img src="img/pinsons_k_salon_large.jpg" alt="Projet Pinsons : le salon sous la charpente en Douglas" data-cms-img="s1.photo2">
+<div class="shade"></div>
+<div class="cap"><a href="projet-pinsons.html" style="color:#FBF8F3;text-decoration:none"><p class="eyebrow" data-cms="s1.t3">Bassin d’Arcachon</p><h2 data-cms="s1.t4">Projet Pinsons</h2></a></div>
+</div>
+<div class="slide" data-i="2">
+<img src="img/linots_hero.jpg" alt="Projet Linots : la cabane et la piscine" data-cms-img="s1.photo3">
+<div class="shade"></div>
+<div class="cap"><a href="projet-linots.html" style="color:#FBF8F3;text-decoration:none"><p class="eyebrow" data-cms="s1.t5">Bassin d’Arcachon</p><h2 data-cms="s1.t6">Projet Linots</h2></a></div>
+</div>
+<div class="slide" data-i="3">
+<img src="img/chevreuil_5.jpg" alt="Projet Chevreuil : la maison avant travaux" data-cms-img="s1.photo4">
+<div class="cap"><a href="projet-chevreuil.html" style="color:#FBF8F3;text-decoration:none"><p class="eyebrow" data-cms="s1.t7">Bassin d’Arcachon · Avant travaux</p><h2 data-cms="s1.t8">Projet Chevreuil</h2></a></div>
+</div>
+<div class="cap" style="pointer-events:none;justify-content:flex-end">
+<div class="ctrl" style="pointer-events:auto">
+<button type="button" class="prev" aria-label="Projet précédent">←</button>
+<span class="count" aria-live="polite">1 / 4</span>
+<button type="button" class="next" aria-label="Projet suivant">→</button>
+</div>
+</div>
+</section>
+
+<!-- 2 · QUI NOUS SOMMES, EN QUELQUES MOTS -->
+<section class="intro" style="background:#4E5756;color:#F5EEDF" data-cms-sec="s2">
+<div class="wrap" style="display:flex;flex-direction:column;gap:30px">
+<p class="eyebrow" style="color:#D9C7AA" data-cms="s2.t1">Bordeaux · Bassin d’Arcachon</p>
+<p class="big" data-cms="s2.t2">Nous rénovons, agrandissons et aménageons les maisons anciennes, du Bassin d’Arcachon à Bordeaux. Un seul interlocuteur, de l’étude à la livraison, <em>pour tous les budgets.</em></p>
+<div style="display:flex;flex-wrap:wrap;gap:14px">
+<a href="accompagnement.html" class="btn" style="background:#F5EEDF;color:#4A2F22" data-cms="s2.t3">L’accompagnement</a>
+<a href="qui-suis-je.html" class="btn" style="border:1px solid #F5EEDF;color:#F5EEDF" data-cms="s2.t4">Qui suis-je</a>
+</div>
+</div>
+</section>
+
+<!-- 3 · RÉALISATIONS -->
+<section id="projets" style="padding:100px 0 110px" data-cms-sec="s3">
+<div class="wrap" style="display:flex;flex-direction:column;gap:34px">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px">
+<h2 class="h2" data-cms="s3.t1">Réalisations</h2>
+<a href="realisations.html" class="eyebrow" style="text-decoration:none" data-cms="s3.t2">Tous les projets →</a>
+</div>
+<div class="grid3">
+<a class="pc" href="projet-pinsons.html"><img src="img/pinsons_j_maison.jpg" alt="Projet Pinsons, Bassin d’Arcachon" data-cms-img="s3.photo1"><p class="eyebrow terra" data-cms="s3.t3">Bassin d’Arcachon</p><h3 class="h3" data-cms="s3.t4">Projet Pinsons</h3></a>
+<a class="pc" href="projet-monneron.html"><div class="ph2" data-cms-img="s3.photo3"><p class="eyebrow">[Photo du projet]</p></div><p class="eyebrow terra" data-cms="s3.t5">Bordeaux</p><h3 class="h3" data-cms="s3.t6">Projet Monneron</h3></a>
+<a class="pc" href="projet-chevreuil.html"><img src="img/chevreuil_1.jpg" alt="Projet Chevreuil, Bassin d’Arcachon" data-cms-img="s3.photo2"><p class="eyebrow terra" data-cms="s3.t7">Bassin d’Arcachon · En cours</p><h3 class="h3" data-cms="s3.t8">Projet Chevreuil</h3></a>
+</div>
+</div>
+</section>
+
+<footer class="foot">
+<div class="wrap" style="display:flex;flex-direction:column;gap:40px">
+<div class="fgrid">
+<img src="img/logo_blanc.svg" alt="Cabanes Ferret, maîtrise d’œuvre, conception, décoration" style="width: 300px; max-width: 100%; height: auto;">
+<div class="fcol"><span data-cms="commun.pied-06-99-48-34-24">06 99 48 34 24</span><span data-cms="commun.pied-cabanesferret-gmail-com">cabanesferret@gmail.com</span><a href="https://www.instagram.com/cabanesferret" data-cms="commun.pied-instagram-cabanesferret">Instagram · @cabanesferret</a></div>
+<div class="fcol"><span data-cms="commun.pied-bassin-d-arcachon">Bassin d’Arcachon</span><span data-cms="commun.pied-bordeaux">Bordeaux</span></div>
+</div>
+<div class="fbase"><p class="eyebrow" data-cms="commun.pied-cabanes-ferret">© Cabanes Ferret</p><p class="eyebrow" data-cms="commun.pied-mentions-legales-a-completer">Mentions légales [à compléter]</p></div>
+</div>
+</footer>
+</div>
+<script src="site.js"></script>
+
+<script>
+(function(){
+  var slides=document.querySelectorAll('.slide'),i=0,n=slides.length,count=document.querySelector('.count'),t;
+  function show(k){slides[i].classList.remove('on');i=(k+n)%n;slides[i].classList.add('on');count.textContent=(i+1)+' / '+n;}
+  function auto(){clearInterval(t);t=setInterval(function(){show(i+1)},6000);}
+  document.querySelector('.next').addEventListener('click',function(){show(i+1);auto();});
+  document.querySelector('.prev').addEventListener('click',function(){show(i-1);auto();});
+  auto();
+})();
+</script>
+<script>
+(function(){
+  var h=document.documentElement,e=document.getElementById('entree'),v=e.querySelector('video'),b=e.querySelector('.entrer'),ok=false;
+  v.muted=true;v.addEventListener('playing',function(){ok=true;e.classList.remove('fixe');});
+  function fixe(){if(!ok)e.classList.add('fixe');}
+  var src=v.querySelectorAll('source');src[src.length-1].addEventListener('error',fixe);
+  var p=v.play&&v.play();if(p&&p.catch)p.catch(function(){setTimeout(function(){v.play().catch(fixe);},300);});
+  setTimeout(fixe,5000);
+  var poster=new Image();poster.src='img/poster_pins.jpg';
+  function fin(){e.remove();h.classList.remove("seuil","entre");}
+  // Dessine l'image du moment (vidéo ou photo) + le voile, en plein écran
+  function capture(){
+    var W=innerWidth,H=innerHeight,r=Math.min(devicePixelRatio||1,2),c=document.createElement('canvas');
+    c.width=W*r;c.height=H*r;var x=c.getContext('2d');
+    var src=(ok&&v.videoWidth)?v:poster,sw=src.videoWidth||src.naturalWidth,sh=src.videoHeight||src.naturalHeight;
+    x.fillStyle='#4E5756';x.fillRect(0,0,c.width,c.height);
+    if(sw&&sh){var k=Math.max(c.width/sw,c.height/sh),dw=sw*k,dh=sh*k;
+      try{x.drawImage(src,(c.width-dw)/2,(c.height-dh)/2,dw,dh);}catch(err){}}
+    x.globalAlpha=.42;x.fillStyle='#1F2423';x.fillRect(0,0,c.width,c.height);
+    return c;
+  }
+  b.addEventListener('click',function(){
+    if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){fin();return;}
+    e.classList.add('efface');
+    setTimeout(function(){
+      var c=capture();
+      ['g','d'].forEach(function(k,i){var d=document.createElement('div');d.className='battant '+k;
+        var cc=i?c:(function(){var n=document.createElement('canvas');n.width=c.width;n.height=c.height;n.getContext('2d').drawImage(c,0,0);return n;})();
+        d.appendChild(cc);e.appendChild(d);});
+      e.classList.add('ouvre');h.classList.add('entre');
+      requestAnimationFrame(function(){requestAnimationFrame(function(){e.classList.add('go');});});
+      setTimeout(fin,1750);
+    },450);
+  });
+})();
+</script>
+
+
+<script src="cms.js"></script>
+</body></html>

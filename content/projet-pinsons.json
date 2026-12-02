@@ -1,0 +1,91 @@
+{
+  "s1": {
+    "afficher": true,
+    "fond": "",
+    "t1": "← Toutes les réalisations",
+    "t2": "Bassin d’Arcachon · Rénovation · Agrandissement · Aménagement",
+    "t3": "Projet Pinsons. <span style=\"font-style: italic;\">La cabane en Douglas.</span>"
+  },
+  "s2": {
+    "afficher": true,
+    "fond": "",
+    "photo1": "img/pinsons_hero.jpg"
+  },
+  "s3": {
+    "afficher": true,
+    "fond": "",
+    "t1": "À première vue, on pourrait croire à une construction neuve. C’est en réalité une maison ancienne, entièrement réhabilitée : bardée, agrandie d’une extension en ossature bois, avec une charpente et une couverture remplacées.",
+    "t2": "Du sol au plafond, le Douglas domine : bardage, charpente, lambris, parquets et terrasse. Seules les menuiseries des fenêtres et des baies vitrées sont en sapin rouge, réalisées sur mesure. Les bois sont laissés bruts, sans traitement, pour vieillir naturellement.",
+    "t3": "Au rez-de-chaussée, un vaste salon-séjour, une cuisine ouverte, un cellier, une buanderie et trois chambres avec salle d’eau privative. À l’étage, une suite parentale avec salle de bains et une salle de jeux.",
+    "t4": "Lieu",
+    "t5": "Bassin d’Arcachon",
+    "t6": "Surface",
+    "t7": "200 m² · 11 couchages",
+    "t8": "Terrain",
+    "t9": "1 300 m² arborés",
+    "t10": "Mission",
+    "t11": "Réhabilitation, extension, aménagement",
+    "t12": "Matière",
+    "t13": "Douglas brut, sapin rouge"
+  },
+  "s4": {
+    "afficher": true,
+    "fond": "",
+    "t1": "La cheminée d’origine et sa poutre en chêne ont été conservées. Le parquet mi-bois en Douglas est cloué sur lambourdes.",
+    "photo1": "img/pinsons_k_salon_large.jpg",
+    "photo2": "img/pinsons_k_cheminee.jpg",
+    "photo3": "img/pinsons_j_sam.jpg",
+    "photo4": "img/pinsons_k_sam_couloir.jpg"
+  },
+  "s5": {
+    "afficher": true,
+    "fond": "",
+    "t1": "« Nous avons préservé la végétation. C’était très important de conserver le cadre, <span style=\"font-style: italic;\">qui fait partie intégrante du projet.</span> »",
+    "t2": "Stéphane Chassang · Maisons & Bois"
+  },
+  "s6": {
+    "afficher": true,
+    "fond": "",
+    "t1": "En façade, de très larges lames de Douglas (300 × 27 mm), laissées brutes : leur teinte se patinera avec le temps.",
+    "photo1": "img/pinsons_nuit_piscine.jpg",
+    "photo2": "img/pinsons_j_jardin.jpg",
+    "photo3": "img/pinsons_k_lanternes.jpg",
+    "photo4": "img/pinsons_n_chambre.jpg",
+    "photo5": "img/pinsons_k_sdb.jpg",
+    "photo6": "img/pinsons_k_chambre2.jpg",
+    "photo7": "img/pinsons_k_table_basse.jpg",
+    "photo8": "img/pinsons_n_facade.jpg"
+  },
+  "s7": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Le chantier",
+    "t2": "De la maison d’origine à la cabane.",
+    "t3": "Avant",
+    "t4": "Démolition",
+    "t5": "Charpente",
+    "t6": "Ossature bois",
+    "t7": "Bardage",
+    "t8": "Après",
+    "photo1": "img/chantier_0763.jpg",
+    "photo2": "img/chantier_0984.jpg",
+    "photo3": "img/chantier_2611.jpg",
+    "photo4": "img/chantier_2700.jpg",
+    "photo5": "img/pinsons_ch_3100.jpg",
+    "photo6": "img/pinsons_crepuscule.jpg"
+  },
+  "s8": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Publié dans Maisons & Bois",
+    "t2": "« Arôme boisé » · « Une réalisation à la fois simple et très haut de gamme. »",
+    "t3": "Article de Vincent Girardet",
+    "t4": "Autres réalisations"
+  },
+  "s9": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Une maison à rénover ? Parlons-en.",
+    "t2": "Parlons de votre projet"
+  }
+}

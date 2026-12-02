@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L’accompagnement · Cabanes Ferret</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon_32.png">
+<link rel="apple-touch-icon" href="img/favicon_180.png">
+<link rel="stylesheet" href="site.css">
+<style>
+@font-face{font-family:'Jost';font-weight:300;src:url(fonts/jost-latin-300-normal.woff2)}
+@font-face{font-family:'Jost';font-weight:300;src:url(fonts/jost-latin-ext-300-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:'Jost';font-weight:400;src:url(fonts/jost-latin-400-normal.woff2)}
+@font-face{font-family:'Jost';font-weight:400;src:url(fonts/jost-latin-ext-400-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:'Jost';font-weight:500;src:url(fonts/jost-latin-500-normal.woff2)}
+@font-face{font-family:'Newsreader';font-weight:200;src:url(fonts/newsreader-latin-200-normal.woff2)}
+@font-face{font-family:'Newsreader';font-weight:300;src:url(fonts/newsreader-latin-300-normal.woff2)}
+@font-face{font-family:'Newsreader';font-weight:200;font-style:italic;src:url(fonts/newsreader-latin-200-italic.woff2)}
+@font-face{font-family:'Newsreader';font-weight:300;font-style:italic;src:url(fonts/newsreader-latin-300-italic.woff2)}
+@font-face{font-family:'Newsreader';font-weight:200;src:url(fonts/newsreader-latin-ext-200-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:'Newsreader';font-weight:300;src:url(fonts/newsreader-latin-ext-300-normal.woff2);unicode-range:U+0100-024F}
+</style>
+
+
+<style>
+body{margin:0;background:#FBF8F3}
+a{color:#A94F35}a:hover{color:#4A2F22}
+.cf{font-family:'Jost',sans-serif;font-weight:300;color:#4A2F22;background:#FBF8F3}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.eyebrow{font-family:'Jost',sans-serif;font-weight:400;font-size:12px;letter-spacing:.32em;text-transform:uppercase;margin:0}
+.h1{font-family:'Newsreader',serif;font-weight:200;font-size:76px;line-height:1.02;letter-spacing:-.02em;margin:0}
+.h2{font-family:'Newsreader',serif;font-weight:300;font-size:46px;line-height:1.08;letter-spacing:-.01em;margin:0}
+.h3{font-family:'Newsreader',serif;font-weight:300;font-size:26px;line-height:1.2;margin:0}
+.lead{font-family:'Newsreader',serif;font-style:italic;font-weight:300;font-size:22px;line-height:1.5;margin:0}
+.p{font-size:17px;line-height:1.7;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;font-family:'Jost',sans-serif;font-weight:400;font-size:13px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;box-sizing:border-box}
+.nav a{color:#4A2F22;text-decoration:none}
+.nav a:hover{color:#A94F35}
+.bard{background-color:#4E5756;background-image:repeating-linear-gradient(90deg,#4E5756 0 46px,#444C4B 46px 48px)}
+.step{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1.3fr);gap:32px;padding:34px 0;border-top:1px solid #D9C7AA;align-items:start}
+.num{font-family:'Newsreader',serif;font-weight:200;font-size:54px;line-height:1;color:#A94F35}
+@media (max-width:900px){.h1{font-size:46px}.h2{font-size:34px}.wrap{padding:0 22px}.cols{grid-template-columns:minmax(0,1fr)!important}.hide-m{display:none!important}.step{grid-template-columns:minmax(0,1fr);gap:12px}}
+</style>
+
+<script>document.documentElement.classList.add("cf-att");setTimeout(function(){document.documentElement.classList.remove("cf-att")},2500)</script>
+<style>html.cf-att .cf{visibility:hidden}</style>
+</head>
+<body>
+<div class="cf" style="width: 100%; min-height: 100%;">
+
+<header class="top">
+<div class="wrap bar">
+<a href="accueil.html" class="brand" aria-label="Cabanes Ferret, accueil"><img src="img/logo_marron.svg" alt="Cabanes Ferret"></a>
+<button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+<nav id="menu" class="nav" aria-label="Menu principal">
+<a href="realisations.html" data-cms="commun.menu-realisations">Réalisations</a>
+<a href="accompagnement.html" aria-current="page" data-cms="commun.menu-l-accompagnement">L’accompagnement</a>
+<a href="qui-suis-je.html" data-cms="commun.menu-qui-suis-je">Qui suis-je</a>
+<a href="contact.html" class="btn dark" data-cms="commun.menu-contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<section style="background: #4E5756; color: #F5EEDF; position: relative; overflow: hidden;" data-cms-sec="s1">
+<div class="bard hide-m" style="position: absolute; right: 0; top: 0; bottom: 0; width: 22%;"></div>
+<div class="hide-m" style="position: absolute; right: 9%; top: 0; bottom: 0; width: 48px; background: #A94F35;"></div>
+<div class="wrap" style="position: relative; padding-top: 100px; padding-bottom: 100px; display: flex; flex-direction: column; gap: 28px; max-width: 1240px;">
+<p class="eyebrow" style="color: #D9C7AA;" data-cms="s1.t1">L’accompagnement</p>
+<h1 class="h1" style="max-width: 820px;" data-cms="s1.t2">De la première idée <span style="font-style: italic;">à la remise des clés.</span></h1>
+<p class="lead" style="max-width: 640px;" data-cms="s1.t3">Un seul interlocuteur pour concevoir, faire construire et habiller votre maison. Vous savez toujours où en est votre projet, et pourquoi.</p>
+</div>
+</section>
+
+<!-- CONCEVOIR -->
+<section style="padding: 110px 0 40px;" data-cms-sec="s2">
+<div class="wrap">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 18px 28px; margin-bottom: 26px;">
+<p class="eyebrow" style="color: #A94F35;" data-cms="s2.t1">Temps 1</p>
+<h2 class="h2" data-cms="s2.t2">Concevoir</h2>
+</div>
+<div class="step">
+<span class="num">01</span>
+<h3 class="h3" data-cms="s2.t3">Écoute de vos envies et étude de faisabilité</h3>
+<p class="p" style="color: #4E5756;" data-cms="s2.t4">Visite du lieu, écoute de vos envies, de vos usages et de votre budget. Nous vérifions ce qui est possible&nbsp;: règles d’urbanisme, état de la maison, contraintes techniques.</p>
+</div>
+<div class="step">
+<span class="num">02</span>
+<h3 class="h3" data-cms="s2.t5">Proposition de plusieurs idées</h3>
+<p class="p" style="color: #4E5756;" data-cms="s2.t6">Plusieurs pistes d’aménagement, pour comparer et choisir en connaissance de cause. Vous gardez la main sur chaque décision.</p>
+</div>
+<div class="step">
+<span class="num">03</span>
+<h3 class="h3" data-cms="s2.t7">Dessins et vues 3D</h3>
+<p class="p" style="color: #4E5756;" data-cms="s2.t8">Plans et vues en trois dimensions pour se projeter avant de lancer les travaux, et ajuster ce qui doit l’être.</p>
+</div>
+<div class="step">
+<span class="num">04</span>
+<h3 class="h3" data-cms="s2.t9">Dépôt du permis de construire</h3>
+<p class="p" style="color: #4E5756;" data-cms="s2.t10">Constitution et dépôt du dossier d’autorisation adapté à votre projet, puis suivi jusqu’à son obtention.</p>
+</div>
+</div>
+</section>
+
+<!-- CONSTRUIRE -->
+<section style="padding: 70px 0 40px;" data-cms-sec="s3">
+<div class="wrap">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 18px 28px; margin-bottom: 26px;">
+<p class="eyebrow" style="color: #A94F35;" data-cms="s3.t1">Temps 2</p>
+<h2 class="h2" data-cms="s3.t2">Construire <span style="font-style: italic; font-weight: 200;">· la maîtrise d’œuvre</span></h2>
+</div>
+<div class="step">
+<span class="num">05</span>
+<h3 class="h3" data-cms="s3.t3">Demandes de chiffrage aux artisans</h3>
+<p class="p" style="color: #4E5756;" data-cms="s3.t4">Consultation des artisans, comparaison des devis et conseils pour arbitrer, avec une équipe d’entreprises que nous connaissons.</p>
+</div>
+<div class="step">
+<span class="num">06</span>
+<h3 class="h3" data-cms="s3.t5">Suivi de chantier</h3>
+<p class="p" style="color: #4E5756;" data-cms="s3.t6">Coordination des corps de métier, visites régulières, respect du planning et du budget. Vous avez un seul numéro à appeler.</p>
+</div>
+<div class="step">
+<span class="num">07</span>
+<h3 class="h3" data-cms="s3.t7">Livraison</h3>
+<p class="p" style="color: #4E5756;" data-cms="s3.t8">Réception des travaux à vos côtés et suivi des derniers ajustements jusqu’à ce que tout soit en ordre.</p>
+</div>
+</div>
+</section>
+
+<!-- HABILLER -->
+<section style="padding: 70px 0 110px;" data-cms-sec="s4">
+<div class="wrap">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 18px 28px; margin-bottom: 26px;">
+<p class="eyebrow" style="color: #A94F35;" data-cms="s4.t1">Temps 3 · si vous le souhaitez</p>
+<h2 class="h2" data-cms="s4.t2">Habiller</h2>
+</div>
+<div class="step">
+<span class="num">08</span>
+<h3 class="h3" data-cms="s4.t3">Conseils déco</h3>
+<p class="p" style="color: #4E5756;" data-cms="s4.t4">Matières, couleurs, mobilier, luminaires, textiles&nbsp;: habiller la maison jusqu’au dernier détail, dans le même esprit que l’architecture.</p>
+</div>
+</div>
+</section>
+
+<!-- PHOTOS -->
+<section style="padding: 0 0 110px;" data-cms-sec="s5">
+<div class="wrap cols" style="display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 24px;">
+<img src="img/pinsons_k_cheminee.jpg" alt="Salon en bois avec cheminée d’origine conservée" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block;" data-cms-img="s5.photo1">
+<img src="img/pinsons_k_chambre2.jpg" alt="Chambre boisée, suspension en fibres naturelles" style="width: 100%; aspect-ratio: 4 / 5.2; object-fit: cover; display: block;" data-cms-img="s5.photo2">
+</div>
+</section>
+
+<!-- ENGAGEMENTS -->
+<section style="background: #F5EEDF; padding: 100px 0;" data-cms-sec="s6">
+<div class="wrap cols" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px;">
+<div style="display: flex; flex-direction: column; gap: 14px;">
+<p class="eyebrow" style="color: #A94F35;" data-cms="s6.t1">Un seul interlocuteur</p>
+<h3 class="h3" data-cms="s6.t2">Moins d’intermédiaires, plus de clarté.</h3>
+<p class="p" style="font-size: 15px; color: #4E5756;" data-cms="s6.t3">Vous échangez avec la même personne du premier rendez-vous à la livraison.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px;">
+<p class="eyebrow" style="color: #A94F35;" data-cms="s6.t4">Tous les budgets</p>
+<h3 class="h3" data-cms="s6.t5">Du plus petit au plus ambitieux.</h3>
+<p class="p" style="font-size: 15px; color: #4E5756;" data-cms="s6.t6">Un aménagement ponctuel comme une réhabilitation complète&nbsp;: le projet s’adapte à votre budget, au plus juste coût.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px;">
+<p class="eyebrow" style="color: #A94F35;" data-cms="s6.t7">À la carte</p>
+<h3 class="h3" data-cms="s6.t8">Tout ou partie de l’accompagnement.</h3>
+<p class="p" style="font-size: 15px; color: #4E5756;" data-cms="s6.t9">De l’étude seule à la mission complète, vous choisissez les étapes dont vous avez besoin.</p>
+</div>
+</div>
+</section>
+
+<section style="background: #A94F35; color: #FBF8F3; padding: 96px 0;" data-cms-sec="s7">
+<div class="wrap cols" style="display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 48px; align-items: center;">
+<h2 class="h2" style="font-weight: 200;" data-cms="s7.t1">Commençons par une visite.</h2>
+<div style="display: flex; flex-direction: column; gap: 14px;">
+<a href="tel:+33699483424" style="color: #FBF8F3; font-family: 'Newsreader', serif; font-size: 30px; font-weight: 300; text-decoration: none;" data-cms="s7.t2">06 99 48 34 24</a>
+<div><a href="contact.html" class="btn" style="background: #FBF8F3; color: #4A2F22;" data-cms="s7.t3">Parlons de votre projet</a></div>
+</div>
+</div>
+</section>
+
+<footer style="background: #4E5756; color: #F5EEDF; padding: 70px 0 40px;">
+<div class="wrap" style="display: flex; flex-direction: column; gap: 44px;">
+<div class="cols" style="display: grid; grid-template-columns: minmax(0, 1.2fr) repeat(3, minmax(0, 1fr)); gap: 32px;">
+<img src="img/logo_blanc.svg" alt="Cabanes Ferret, maîtrise d’œuvre, conception, décoration" style="width: 300px; max-width: 100%; height: auto;">
+<nav aria-label="Pied de page" style="display: flex; flex-direction: column; gap: 12px; font-size: 15px;">
+<a href="accompagnement.html" style="color: #F5EEDF; text-decoration: none;" data-cms="commun.pied-l-accompagnement-2">L’accompagnement</a>
+<a href="realisations.html" style="color: #F5EEDF; text-decoration: none;" data-cms="commun.pied-realisations-2">Réalisations</a>
+<a href="qui-suis-je.html" style="color: #F5EEDF; text-decoration: none;" data-cms="commun.pied-qui-suis-je-2">Qui suis-je</a>
+<a href="contact.html" style="color: #F5EEDF; text-decoration: none;" data-cms="commun.pied-contact-2">Contact</a>
+</nav>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px;">
+<span data-cms="commun.pied-06-99-48-34-24">06 99 48 34 24</span>
+<span data-cms="commun.pied-cabanesferret-gmail-com">cabanesferret@gmail.com</span>
+<a href="https://www.instagram.com/cabanesferret" style="color: #F5EEDF;" data-cms="commun.pied-instagram-cabanesferret">Instagram · @cabanesferret</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 15px;">
+<span data-cms="commun.pied-bassin-d-arcachon">Bassin d’Arcachon</span><span data-cms="commun.pied-bordeaux">Bordeaux</span>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid #F5EEDF; padding-top: 22px;">
+<p class="eyebrow" style="font-size: 11px;" data-cms="commun.pied-cabanes-ferret">© Cabanes Ferret</p>
+<p class="eyebrow" style="font-size: 11px;" data-cms="commun.pied-mentions-legales-a-completer">Mentions légales [à compléter]</p>
+</div>
+</div>
+</footer>
+</div>
+<script src="site.js"></script>
+
+
+<script src="cms.js"></script>
+</body></html>

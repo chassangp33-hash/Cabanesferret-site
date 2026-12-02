@@ -1,0 +1,62 @@
+@font-face{font-family:'Jost';font-weight:300;src:url(fonts/jost-latin-300-normal.woff2)}
+@font-face{font-family:'Jost';font-weight:300;src:url(fonts/jost-latin-ext-300-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:'Jost';font-weight:400;src:url(fonts/jost-latin-400-normal.woff2)}
+@font-face{font-family:'Jost';font-weight:400;src:url(fonts/jost-latin-ext-400-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:'Jost';font-weight:500;src:url(fonts/jost-latin-500-normal.woff2)}
+@font-face{font-family:'Newsreader';font-weight:200;src:url(fonts/newsreader-latin-200-normal.woff2)}
+@font-face{font-family:'Newsreader';font-weight:300;src:url(fonts/newsreader-latin-300-normal.woff2)}
+@font-face{font-family:'Newsreader';font-weight:200;font-style:italic;src:url(fonts/newsreader-latin-200-italic.woff2)}
+@font-face{font-family:'Newsreader';font-weight:300;font-style:italic;src:url(fonts/newsreader-latin-300-italic.woff2)}
+@font-face{font-family:'Newsreader';font-weight:200;src:url(fonts/newsreader-latin-ext-200-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:'Newsreader';font-weight:300;src:url(fonts/newsreader-latin-ext-300-normal.woff2);unicode-range:U+0100-024F}
+
+body{margin:0;background:#FBF8F3}
+a{color:#A94F35}a:hover{color:#4A2F22}
+.cf{font-family:'Jost',sans-serif;font-weight:300;color:#4A2F22;background:#FBF8F3}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.eyebrow{font-family:'Jost',sans-serif;font-weight:400;font-size:12px;letter-spacing:.32em;text-transform:uppercase;margin:0}
+.terra{color:#A94F35}
+.h1{font-family:'Newsreader',serif;font-weight:200;font-size:76px;line-height:1.02;letter-spacing:-.02em;margin:0}
+.h2{font-family:'Newsreader',serif;font-weight:300;font-size:46px;line-height:1.08;letter-spacing:-.01em;margin:0}
+.h3{font-family:'Newsreader',serif;font-weight:300;font-size:26px;line-height:1.2;margin:0}
+.lead{font-family:'Newsreader',serif;font-style:italic;font-weight:300;font-size:22px;line-height:1.5;margin:0}
+.p{font-size:17px;line-height:1.7;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;font-family:'Jost',sans-serif;font-weight:400;font-size:13px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;box-sizing:border-box;border:0;cursor:pointer}
+.btn.dark{background:#4A2F22;color:#F5EEDF}
+.btn.dark:hover{background:#A94F35;color:#FBF8F3}
+.btn.line{border:1px solid #4A2F22;color:#4A2F22;background:transparent}
+.btn.line:hover{background:#4A2F22;color:#F5EEDF}
+
+/* EN-TÊTE COMMUN */
+.top{background:#FBF8F3;border-bottom:1px solid #D9C7AA;position:sticky;top:0;z-index:20}
+.top .bar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:12px;padding-bottom:12px}
+.brand{display:block;line-height:0}
+.brand img{width:300px;height:auto}
+.nav{display:flex;align-items:center;gap:34px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:400}
+.nav a{color:#4A2F22;text-decoration:none}
+.nav a:hover,.nav a[aria-current="page"]{color:#A94F35}
+.nav a.btn{color:#F5EEDF;min-height:46px;padding:0 24px}
+.nav a.btn:hover,.nav a.btn[aria-current="page"]{color:#FBF8F3}
+.burger{display:none;width:46px;height:46px;border:1px solid #4A2F22;background:transparent;cursor:pointer;padding:0;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.burger span{display:block;width:20px;height:1px;background:#4A2F22}
+
+/* PIED DE PAGE COMMUN */
+.foot{background:#4E5756;color:#F5EEDF;padding:70px 0 40px}
+.foot a{color:#F5EEDF}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr));gap:32px}
+.fcol{display:flex;flex-direction:column;gap:12px;font-size:15px}
+.fbase{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #F5EEDF;padding-top:22px}
+.fbase .eyebrow{font-size:11px}
+
+@media (max-width:900px){
+ .h1{font-size:46px}.h2{font-size:34px}.wrap{padding:0 22px}
+ .cols{grid-template-columns:minmax(0,1fr)!important}.hide-m{display:none!important}
+ .top .bar{flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+ .brand img{width:240px}
+ .burger{display:flex}
+ .nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:8px 0 6px}
+ .nav.open{display:flex}
+ .nav a{padding:16px 0;border-top:1px solid #D9C7AA;font-size:14px}
+ .nav a.btn{margin-top:14px;border-top:0}
+ .fgrid{grid-template-columns:minmax(0,1fr)}
+}

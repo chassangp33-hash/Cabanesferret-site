@@ -1,0 +1,2497 @@
+# Configuration de Pages CMS (https://app.pagescms.org)
+media:
+  input: img
+  output: /img
+  categories: [image]
+  rename: safe
+
+content:
+  - name: theme
+    label: "Couleurs et polices"
+    type: file
+    path: content/theme.json
+    fields:
+      - name: couleurs
+        label: "Couleurs du site (remplacent la couleur d’origine sur toutes les pages)"
+        type: object
+        fields:
+          - name: brun
+            label: "Brun (textes, boutons foncés)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: terre_cuite
+            label: "Terre cuite (accents, liens)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: gris_vert
+            label: "Gris vert (bandeaux, pied de page)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: creme
+            label: "Crème"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: ivoire
+            label: "Ivoire (fond des pages)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: lin
+            label: "Lin (filets, encadrés)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+      - name: polices
+        label: "Polices"
+        type: object
+        fields:
+          - name: titres
+            label: "Police des titres"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Police d’origine" }
+                - { value: "gill", label: "Gill Sans (charte)" }
+                - { value: "newsreader", label: "Newsreader (titres actuels)" }
+                - { value: "jost", label: "Jost (textes actuels)" }
+                - { value: "cormorant", label: "Cormorant Garamond" }
+                - { value: "playfair", label: "Playfair Display" }
+                - { value: "lora", label: "Lora" }
+                - { value: "montserrat", label: "Montserrat" }
+                - { value: "lato", label: "Lato" }
+                - { value: "raleway", label: "Raleway" }
+          - name: texte
+            label: "Police des textes"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Police d’origine" }
+                - { value: "gill", label: "Gill Sans (charte)" }
+                - { value: "newsreader", label: "Newsreader (titres actuels)" }
+                - { value: "jost", label: "Jost (textes actuels)" }
+                - { value: "cormorant", label: "Cormorant Garamond" }
+                - { value: "playfair", label: "Playfair Display" }
+                - { value: "lora", label: "Lora" }
+                - { value: "montserrat", label: "Montserrat" }
+                - { value: "lato", label: "Lato" }
+                - { value: "raleway", label: "Raleway" }
+  - name: commun
+    label: "Menu et pied de page"
+    type: file
+    path: content/commun.json
+    fields:
+      - name: menu-realisations
+        label: "Menu · Réalisations"
+        type: string
+      - name: menu-l-accompagnement
+        label: "Menu · L’accompagnement"
+        type: string
+      - name: menu-qui-suis-je
+        label: "Menu · Qui suis-je"
+        type: string
+      - name: menu-contact
+        label: "Menu · Contact"
+        type: string
+      - name: pied-06-99-48-34-24
+        label: "Pied de page · 06 99 48 34 24"
+        type: string
+      - name: pied-cabanesferret-gmail-com
+        label: "Pied de page · cabanesferret@gmail.com"
+        type: string
+      - name: pied-instagram-cabanesferret
+        label: "Pied de page · Instagram · @cabanesferret"
+        type: string
+      - name: pied-bassin-d-arcachon
+        label: "Pied de page · Bassin d’Arcachon"
+        type: string
+      - name: pied-bordeaux
+        label: "Pied de page · Bordeaux"
+        type: string
+      - name: pied-cabanes-ferret
+        label: "Pied de page · © Cabanes Ferret"
+        type: string
+      - name: pied-mentions-legales-a-completer
+        label: "Pied de page · Mentions légales [à compléter]"
+        type: string
+      - name: pied-l-accompagnement-2
+        label: "Pied de page · L’accompagnement"
+        type: string
+      - name: pied-realisations-2
+        label: "Pied de page · Réalisations"
+        type: string
+      - name: pied-qui-suis-je-2
+        label: "Pied de page · Qui suis-je"
+        type: string
+      - name: pied-contact-2
+        label: "Pied de page · Contact"
+        type: string
+  - name: accueil
+    label: "Page · Accueil"
+    type: file
+    path: content/accueil.json
+    fields:
+      - name: s1
+        label: "Section 1 · Projet Pinsons"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Bassin d’Arcachon"
+            type: string
+          - name: t2
+            label: "Projet Pinsons"
+            type: string
+          - name: t3
+            label: "Bassin d’Arcachon"
+            type: string
+          - name: t4
+            label: "Projet Pinsons"
+            type: string
+          - name: t5
+            label: "Bassin d’Arcachon"
+            type: string
+          - name: t6
+            label: "Projet Linots"
+            type: string
+          - name: t7
+            label: "Bassin d’Arcachon · Avant travaux"
+            type: string
+          - name: t8
+            label: "Projet Chevreuil"
+            type: string
+          - name: photo1
+            label: "Photo · Projet Pinsons : la maison en Douglas et sa piscin"
+            type: image
+          - name: photo2
+            label: "Photo · Projet Pinsons : le salon sous la charpente en Dou"
+            type: image
+          - name: photo3
+            label: "Photo · Projet Linots : la cabane et la piscine"
+            type: image
+          - name: photo4
+            label: "Photo · Projet Chevreuil : la maison avant travaux"
+            type: image
+      - name: s2
+        label: "Section 2 · Bordeaux · Bassin d’Arcachon"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Bordeaux · Bassin d’Arcachon"
+            type: string
+          - name: t2
+            label: "Nous rénovons, agrandissons et aménageons les maisons ancien…"
+            type: rich-text
+            options:
+              format: html
+              media: false
+          - name: t3
+            label: "L’accompagnement"
+            type: string
+          - name: t4
+            label: "Qui suis-je"
+            type: string
+      - name: s3
+        label: "Section 3 · Réalisations"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Réalisations"
+            type: string
+          - name: t2
+            label: "Tous les projets →"
+            type: string
+          - name: t3
+            label: "Bassin d’Arcachon"
+            type: string
+          - name: t4
+            label: "Projet Pinsons"
+            type: string
+          - name: t5
+            label: "Bordeaux"
+            type: string
+          - name: t6
+            label: "Projet Monneron"
+            type: string
+          - name: t7
+            label: "Bassin d’Arcachon · En cours"
+            type: string
+          - name: t8
+            label: "Projet Chevreuil"
+            type: string
+          - name: photo1
+            label: "Photo · Projet Pinsons, Bassin d’Arcachon"
+            type: image
+          - name: photo2
+            label: "Photo · Projet Chevreuil, Bassin d’Arcachon"
+            type: image
+          - name: photo3
+            label: "Photo à ajouter · Photo du projet"
+            type: image
+  - name: realisations
+    label: "Page · Réalisations"
+    type: file
+    path: content/realisations.json
+    fields:
+      - name: s1
+        label: "Section 1 · Des maisons rendues au bois et à la lumi"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Réalisations"
+            type: string
+          - name: t2
+            label: "Des maisons rendues au bois et à la lumière."
+            type: rich-text
+            options:
+              format: html
+              media: false
+          - name: t3
+            label: "Rénovations, agrandissements et aménagements, à Bordeaux et …"
+            type: string
+          - name: t4
+            label: "Tous les projets"
+            type: string
+          - name: t5
+            label: "Bassin d’Arcachon"
+            type: string
+          - name: t6
+            label: "Bordeaux"
+            type: string
+      - name: s2
+        label: "Section 2 · Projet Pinsons"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Bassin d’Arcachon"
+            type: string
+          - name: t2
+            label: "Projet Pinsons"
+            type: string
+          - name: t3
+            label: "Bordeaux"
+            type: string
+          - name: t4
+            label: "Projet Monneron"
+            type: string
+          - name: t5
+            label: "Bassin d’Arcachon"
+            type: string
+          - name: t6
+            label: "Projet Chevreuil"
+            type: string
+          - name: t7
+            label: "Bassin d’Arcachon"
+            type: string
+          - name: t8
+            label: "Projet Linots"
+            type: string
+          - name: t9
+            label: "Bordeaux"
+            type: string
+          - name: t10
+            label: "Projet Saint-Saëns"
+            type: string
+          - name: photo1
+            label: "Photo · Projet Pinsons, Bassin d’Arcachon"
+            type: image
+          - name: photo2
+            label: "Photo · Projet Chevreuil, Bassin d’Arcachon"
+            type: image
+          - name: photo3
+            label: "Photo · Projet Linots, Bassin d’Arcachon"
+            type: image
+          - name: photo4
+            label: "Photo à ajouter · Photo à venir"
+            type: image
+          - name: photo5
+            label: "Photo à ajouter · Photo à venir"
+            type: image
+      - name: s3
+        label: "Section 3 · Votre maison sera peut-être la prochaine"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Votre maison sera peut-être la prochaine."
+            type: string
+          - name: t2
+            label: "Parlons de votre projet"
+            type: string
+  - name: accompagnement
+    label: "Page · L’accompagnement"
+    type: file
+    path: content/accompagnement.json
+    fields:
+      - name: s1
+        label: "Section 1 · De la première idée à la remise des clés"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "L’accompagnement"
+            type: string
+          - name: t2
+            label: "De la première idée à la remise des clés."
+            type: rich-text
+            options:
+              format: html
+              media: false
+          - name: t3
+            label: "Un seul interlocuteur pour concevoir, faire construire et ha…"
+            type: text
+      - name: s2
+        label: "Section 2 · Concevoir"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Temps 1"
+            type: string
+          - name: t2
+            label: "Concevoir"
+            type: string
+          - name: t3
+            label: "Écoute de vos envies et étude de faisabilité"
+            type: string
+          - name: t4
+            label: "Visite du lieu, écoute de vos envies, de vos usages et de vo…"
+            type: text
+          - name: t5
+            label: "Proposition de plusieurs idées"
+            type: string
+          - name: t6
+            label: "Plusieurs pistes d’aménagement, pour comparer et choisir en …"
+            type: text
+          - name: t7
+            label: "Dessins et vues 3D"
+            type: string
+          - name: t8
+            label: "Plans et vues en trois dimensions pour se projeter avant de …"
+            type: text
+          - name: t9
+            label: "Dépôt du permis de construire"
+            type: string
+          - name: t10
+            label: "Constitution et dépôt du dossier d’autorisation adapté à vot…"
+            type: text
+      - name: s3
+        label: "Section 3 · Construire · la maîtrise d’œuvre"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Temps 2"
+            type: string
+          - name: t2
+            label: "Construire · la maîtrise d’œuvre"
+            type: rich-text
+            options:
+              format: html
+              media: false
+          - name: t3
+            label: "Demandes de chiffrage aux artisans"
+            type: string
+          - name: t4
+            label: "Consultation des artisans, comparaison des devis et conseils…"
+            type: text
+          - name: t5
+            label: "Suivi de chantier"
+            type: string
+          - name: t6
+            label: "Coordination des corps de métier, visites régulières, respec…"
+            type: text
+          - name: t7
+            label: "Livraison"
+            type: string
+          - name: t8
+            label: "Réception des travaux à vos côtés et suivi des derniers ajus…"
+            type: text
+      - name: s4
+        label: "Section 4 · Habiller"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Temps 3 · si vous le souhaitez"
+            type: string
+          - name: t2
+            label: "Habiller"
+            type: string
+          - name: t3
+            label: "Conseils déco"
+            type: string
+          - name: t4
+            label: "Matières, couleurs, mobilier, luminaires, textiles : habille…"
+            type: text
+      - name: s5
+        label: "Section 5"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: photo1
+            label: "Photo · Salon en bois avec cheminée d’origine conservée"
+            type: image
+          - name: photo2
+            label: "Photo · Chambre boisée, suspension en fibres naturelles"
+            type: image
+      - name: s6
+        label: "Section 6 · Moins d’intermédiaires, plus de clarté."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Un seul interlocuteur"
+            type: string
+          - name: t2
+            label: "Moins d’intermédiaires, plus de clarté."
+            type: string
+          - name: t3
+            label: "Vous échangez avec la même personne du premier rendez-vous à…"
+            type: string
+          - name: t4
+            label: "Tous les budgets"
+            type: string
+          - name: t5
+            label: "Du plus petit au plus ambitieux."
+            type: string
+          - name: t6
+            label: "Un aménagement ponctuel comme une réhabilitation complète : …"
+            type: text
+          - name: t7
+            label: "À la carte"
+            type: string
+          - name: t8
+            label: "Tout ou partie de l’accompagnement."
+            type: string
+          - name: t9
+            label: "De l’étude seule à la mission complète, vous choisissez les …"
+            type: string
+      - name: s7
+        label: "Section 7 · Commençons par une visite."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Commençons par une visite."
+            type: string
+          - name: t2
+            label: "06 99 48 34 24"
+            type: string
+          - name: t3
+            label: "Parlons de votre projet"
+            type: string
+  - name: qui-suis-je
+    label: "Page · Qui suis-je"
+    type: file
+    path: content/qui-suis-je.json
+    fields:
+      - name: s1
+        label: "Section 1 · Stéphane Chassang"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Qui suis-je"
+            type: string
+          - name: t2
+            label: "Stéphane Chassang"
+            type: string
+          - name: t3
+            label: "Entrepreneur depuis 1994, passionné de bois depuis toujours.…"
+            type: text
+          - name: photo1
+            label: "Photo à ajouter · Portrait de Stéphane Chassang"
+            type: image
+      - name: s2
+        label: "Section 2 · Le bois, avant tout"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Le bois, avant tout"
+            type: string
+          - name: t2
+            label: "« J’ai toujours aimé le bois. J’ai toujours été bricoleur. J…"
+            type: rich-text
+            options:
+              format: html
+              media: false
+          - name: t3
+            label: "Maisons & Bois"
+            type: string
+          - name: t4
+            label: "Ce goût du bois et du travail bien fait guide chaque projet …"
+            type: text
+      - name: s3
+        label: "Section 3 · Mon parcours"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Mon parcours"
+            type: string
+          - name: t2
+            label: "1994"
+            type: string
+          - name: t3
+            label: "Entrepreneur"
+            type: string
+          - name: t4
+            label: "Création de ma première entreprise."
+            type: string
+          - name: t5
+            label: "Agencement"
+            type: string
+          - name: t6
+            label: "Une entreprise d’agencement bois"
+            type: string
+          - name: t7
+            label: "Le métier du sur-mesure : dessiner, fabriquer et poser des a…"
+            type: string
+          - name: t8
+            label: "2015"
+            type: string
+          - name: t9
+            label: "Construire des maisons de A à Z"
+            type: string
+          - name: t10
+            label: "Création de Wood Side, une structure à taille humaine pour c…"
+            type: text
+          - name: t11
+            label: "Aujourd’hui"
+            type: string
+          - name: t12
+            label: "Cabanes Ferret"
+            type: string
+          - name: t13
+            label: "Rénovation de maisons anciennes, agrandissement, aménagement…"
+            type: text
+      - name: s4
+        label: "Section 4 · À taille humaine"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "À taille humaine"
+            type: string
+          - name: t2
+            label: "« C’est une petite structure que je veux à taille humaine. »"
+            type: string
+          - name: t3
+            label: "Un seul interlocuteur, qui connaît votre maison et votre pro…"
+            type: string
+          - name: t4
+            label: "La matière vraie"
+            type: string
+          - name: t5
+            label: "« Tous les bois sont naturels et sans traitement. On le lais…"
+            type: string
+          - name: t6
+            label: "Des matériaux choisis pour durer et bien vieillir."
+            type: string
+          - name: t7
+            label: "Une équipe en place"
+            type: string
+          - name: t8
+            label: "Des artisans de confiance, réunis projet après projet."
+            type: string
+          - name: t9
+            label: "[Présentation de l’équipe à compléter : métiers, noms, photo…"
+            type: string
+      - name: s5
+        label: "Section 5 · Mes plus grands projets"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Mes plus grands projets"
+            type: string
+          - name: t2
+            label: "Bassin d’Arcachon · 200 m²"
+            type: string
+          - name: t3
+            label: "Projet Pinsons"
+            type: string
+          - name: t4
+            label: "Bordeaux"
+            type: string
+          - name: t5
+            label: "Projet Monneron"
+            type: string
+          - name: t6
+            label: "Bordeaux"
+            type: string
+          - name: t7
+            label: "Projet Saint-Saëns"
+            type: string
+          - name: photo1
+            label: "Photo · Projet Pinsons, Bassin d’Arcachon"
+            type: image
+          - name: photo2
+            label: "Photo à ajouter · Photo du projet"
+            type: image
+          - name: photo3
+            label: "Photo à ajouter · Photo du projet"
+            type: image
+      - name: s6
+        label: "Section 6 · Rencontrons-nous sur place."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Rencontrons-nous sur place."
+            type: string
+          - name: t2
+            label: "06 99 48 34 24"
+            type: string
+          - name: t3
+            label: "Parlons de votre projet"
+            type: string
+  - name: contact
+    label: "Page · Contact"
+    type: file
+    path: content/contact.json
+    fields:
+      - name: s1
+        label: "Section 1 · Parlons de votre projet."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Contact"
+            type: string
+          - name: t2
+            label: "Parlons de votre projet."
+            type: rich-text
+            options:
+              format: html
+              media: false
+          - name: t3
+            label: "Racontez-nous votre maison et vos envies. Nous vous rappelon…"
+            type: text
+          - name: t4
+            label: "Stéphane Chassang · Gérant"
+            type: string
+          - name: t5
+            label: "06 99 48 34 24"
+            type: string
+          - name: t6
+            label: "cabanesferret@gmail.com"
+            type: string
+          - name: t7
+            label: "Instagram · @cabanesferret"
+            type: string
+          - name: t8
+            label: "Secteurs"
+            type: string
+          - name: t9
+            label: "Bassin d’Arcachon · Bordeaux"
+            type: string
+          - name: t10
+            label: "Nom"
+            type: string
+          - name: t11
+            label: "Téléphone"
+            type: string
+          - name: t12
+            label: "E-mail"
+            type: string
+          - name: t13
+            label: "Lieu du projet"
+            type: string
+          - name: t14
+            label: "Type de projet"
+            type: string
+          - name: t15
+            label: "Ampleur du projet"
+            type: string
+          - name: t16
+            label: "Votre projet"
+            type: string
+          - name: t17
+            label: "Vos informations servent uniquement à vous recontacter. [Men…"
+            type: string
+          - name: t18
+            label: "Envoyer"
+            type: string
+  - name: projet-pinsons
+    label: "Page · Projet Pinsons"
+    type: file
+    path: content/projet-pinsons.json
+    fields:
+      - name: s1
+        label: "Section 1 · Projet Pinsons. La cabane en Douglas."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "← Toutes les réalisations"
+            type: string
+          - name: t2
+            label: "Bassin d’Arcachon · Rénovation · Agrandissement · Aménagemen…"
+            type: string
+          - name: t3
+            label: "Projet Pinsons. La cabane en Douglas."
+            type: rich-text
+            options:
+              format: html
+              media: false
+      - name: s2
+        label: "Section 2"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: photo1
+            label: "Photo · La maison en Douglas et sa piscine au crépuscule"
+            type: image
+      - name: s3
+        label: "Section 3 · À première vue, on pourrait croire à une"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "À première vue, on pourrait croire à une construction neuve.…"
+            type: text
+          - name: t2
+            label: "Du sol au plafond, le Douglas domine : bardage, charpente, l…"
+            type: text
+          - name: t3
+            label: "Au rez-de-chaussée, un vaste salon-séjour, une cuisine ouver…"
+            type: text
+          - name: t4
+            label: "Lieu"
+            type: string
+          - name: t5
+            label: "Bassin d’Arcachon"
+            type: string
+          - name: t6
+            label: "Surface"
+            type: string
+          - name: t7
+            label: "200 m² · 11 couchages"
+            type: string
+          - name: t8
+            label: "Terrain"
+            type: string
+          - name: t9
+            label: "1 300 m² arborés"
+            type: string
+          - name: t10
+            label: "Mission"
+            type: string
+          - name: t11
+            label: "Réhabilitation, extension, aménagement"
+            type: string
+          - name: t12
+            label: "Matière"
+            type: string
+          - name: t13
+            label: "Douglas brut, sapin rouge"
+            type: string
+      - name: s4
+        label: "Section 4 · La cheminée d’origine et sa poutre en ch"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "La cheminée d’origine et sa poutre en chêne ont été conservé…"
+            type: text
+          - name: photo1
+            label: "Photo · Le salon sous la charpente en Douglas, ouvert sur "
+            type: image
+          - name: photo2
+            label: "Photo · La cheminée d’origine et sa poutre en chêne conser"
+            type: image
+          - name: photo3
+            label: "Photo · La salle à manger boisée"
+            type: image
+          - name: photo4
+            label: "Photo · Vue de la salle à manger vers le salon et l’escali"
+            type: image
+      - name: s5
+        label: "Section 5 · « Nous avons préservé la végétation. C’é"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "« Nous avons préservé la végétation. C’était très important …"
+            type: rich-text
+            options:
+              format: html
+              media: false
+          - name: t2
+            label: "Stéphane Chassang · Maisons & Bois"
+            type: string
+      - name: s6
+        label: "Section 6 · En façade, de très larges lames de Dougl"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "En façade, de très larges lames de Douglas (300 × 27 mm), la…"
+            type: text
+          - name: photo1
+            label: "Photo · La maison illuminée depuis la piscine"
+            type: image
+          - name: photo2
+            label: "Photo · Le jardin et ses pins conservés"
+            type: image
+          - name: photo3
+            label: "Photo · La terrasse couverte et ses suspensions en osier"
+            type: image
+          - name: photo4
+            label: "Photo · Une chambre vue depuis la terrasse"
+            type: image
+          - name: photo5
+            label: "Photo · La salle de bains en Douglas, vasques et robinette"
+            type: image
+          - name: photo6
+            label: "Photo · Une chambre ouverte sur le jardin"
+            type: image
+          - name: photo7
+            label: "Photo · Mobilier en Douglas dessiné sur mesure pour la ter"
+            type: image
+          - name: photo8
+            label: "Photo · La maison illuminée, terrasses et banquettes"
+            type: image
+      - name: s7
+        label: "Section 7 · De la maison d’origine à la cabane."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Le chantier"
+            type: string
+          - name: t2
+            label: "De la maison d’origine à la cabane."
+            type: string
+          - name: t3
+            label: "Avant"
+            type: string
+          - name: t4
+            label: "Démolition"
+            type: string
+          - name: t5
+            label: "Charpente"
+            type: string
+          - name: t6
+            label: "Ossature bois"
+            type: string
+          - name: t7
+            label: "Bardage"
+            type: string
+          - name: t8
+            label: "Après"
+            type: string
+          - name: photo1
+            label: "Photo · La maison d’origine, avant travaux"
+            type: image
+          - name: photo2
+            label: "Photo · L’intérieur en cours de démolition"
+            type: image
+          - name: photo3
+            label: "Photo · La nouvelle charpente en Douglas"
+            type: image
+          - name: photo4
+            label: "Photo · Extension en ossature bois"
+            type: image
+          - name: photo5
+            label: "Photo · Bardage et terrasses en cours"
+            type: image
+          - name: photo6
+            label: "Photo · La maison terminée"
+            type: image
+      - name: s8
+        label: "Section 8 · Publié dans Maisons & Bois"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Publié dans Maisons & Bois"
+            type: string
+          - name: t2
+            label: "« Arôme boisé » · « Une réalisation à la fois simple et très…"
+            type: string
+          - name: t3
+            label: "Article de Vincent Girardet"
+            type: string
+          - name: t4
+            label: "Autres réalisations"
+            type: string
+      - name: s9
+        label: "Section 9 · Une maison à rénover ? Parlons-en."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Une maison à rénover ? Parlons-en."
+            type: string
+          - name: t2
+            label: "Parlons de votre projet"
+            type: string
+  - name: projet-linots
+    label: "Page · Projet Linots"
+    type: file
+    path: content/projet-linots.json
+    fields:
+      - name: s1
+        label: "Section 1 · Projet Linots. Du garage à la cabane."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "← Toutes les réalisations"
+            type: string
+          - name: t2
+            label: "Bassin d’Arcachon · Transformation · Aménagement extérieur"
+            type: string
+          - name: t3
+            label: "Projet Linots. Du garage à la cabane."
+            type: rich-text
+            options:
+              format: html
+              media: false
+      - name: s2
+        label: "Section 2"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: photo1
+            label: "Photo · La cabane en bois et la piscine au milieu du jardi"
+            type: image
+      - name: s3
+        label: "Section 3 · Un ancien garage, transformé en cabane a"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Un ancien garage, transformé en cabane au fond du jardin, av…"
+            type: string
+          - name: t2
+            label: "[Détails : la demande du client, les matériaux, les choix te…"
+            type: text
+          - name: t3
+            label: "Lieu"
+            type: string
+          - name: t4
+            label: "Bassin d’Arcachon"
+            type: string
+          - name: t5
+            label: "Mission"
+            type: string
+          - name: t6
+            label: "Transformation d’un garage en cabane"
+            type: string
+          - name: t7
+            label: "Surface"
+            type: string
+          - name: t8
+            label: "[à compléter]"
+            type: string
+          - name: t9
+            label: "Durée"
+            type: string
+          - name: t10
+            label: "[à compléter]"
+            type: string
+      - name: s4
+        label: "Section 4"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: photo1
+            label: "Photo · La cabane et ses transats au bord de la piscine"
+            type: image
+          - name: photo2
+            label: "Photo · La façade de la cabane, ses menuiseries et ses lam"
+            type: image
+          - name: photo3
+            label: "Photo · La cabane en bois, fronton et lambrequins blancs"
+            type: image
+          - name: photo4
+            label: "Photo · La piscine, la cabane et la terrasse"
+            type: image
+      - name: s5
+        label: "Section 5 · Le garage, le chantier, la cabane."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Avant · après"
+            type: string
+          - name: t2
+            label: "Le garage, le chantier, la cabane."
+            type: string
+          - name: t3
+            label: "Avant"
+            type: string
+          - name: t4
+            label: "Chantier"
+            type: string
+          - name: t5
+            label: "Après"
+            type: string
+          - name: photo1
+            label: "Photo · L’ancien garage et son abri, avant travaux"
+            type: image
+          - name: photo2
+            label: "Photo · La cabane bardée, la piscine en construction"
+            type: image
+          - name: photo3
+            label: "Photo · La cabane terminée"
+            type: image
+      - name: s6
+        label: "Section 6 · Projet suivant"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Projet suivant"
+            type: string
+          - name: t2
+            label: "Projet Saint-Saëns →"
+            type: string
+      - name: s7
+        label: "Section 7 · Projet suivant"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Projet suivant"
+            type: string
+          - name: t2
+            label: "Projet Saint-Saëns →"
+            type: string
+      - name: s8
+        label: "Section 8 · Une maison à rénover ? Parlons-en."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Une maison à rénover ? Parlons-en."
+            type: string
+          - name: t2
+            label: "Parlons de votre projet"
+            type: string
+  - name: projet-chevreuil
+    label: "Page · Projet Chevreuil"
+    type: file
+    path: content/projet-chevreuil.json
+    fields:
+      - name: s1
+        label: "Section 1 · Projet Chevreuil."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "← Toutes les réalisations"
+            type: string
+          - name: t2
+            label: "Bassin d’Arcachon · Projet en cours · [Type de travaux à com…"
+            type: string
+          - name: t3
+            label: "Projet Chevreuil."
+            type: string
+      - name: s2
+        label: "Section 2 · La maison avant travaux"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "La maison avant travaux"
+            type: string
+          - name: photo1
+            label: "Photo · La maison avant travaux"
+            type: image
+      - name: s3
+        label: "Section 3 · [Présentation du projet : la maison, la "
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "[Présentation du projet : la maison, la demande du client, c…"
+            type: string
+          - name: t2
+            label: "[Détails : matériaux, contraintes, choix techniques et décor…"
+            type: string
+          - name: t3
+            label: "Lieu"
+            type: string
+          - name: t4
+            label: "Bassin d’Arcachon"
+            type: string
+          - name: t5
+            label: "Surface"
+            type: string
+          - name: t6
+            label: "[à compléter]"
+            type: string
+          - name: t7
+            label: "Mission"
+            type: string
+          - name: t8
+            label: "[à compléter]"
+            type: string
+          - name: t9
+            label: "Durée"
+            type: string
+          - name: t10
+            label: "[à compléter]"
+            type: string
+      - name: s4
+        label: "Section 4"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: photo1
+            label: "Photo · Le jardin avant travaux"
+            type: image
+          - name: photo2
+            label: "Photo · La façade latérale avant travaux"
+            type: image
+          - name: photo3
+            label: "Photo · La maison sous les pins, avant travaux"
+            type: image
+      - name: s5
+        label: "Section 5 · Projet suivant"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Projet suivant"
+            type: string
+          - name: t2
+            label: "Projet Linots →"
+            type: string
+      - name: s6
+        label: "Section 6 · Une maison à rénover ? Parlons-en."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Une maison à rénover ? Parlons-en."
+            type: string
+          - name: t2
+            label: "Parlons de votre projet"
+            type: string
+  - name: projet-monneron
+    label: "Page · Projet Monneron"
+    type: file
+    path: content/projet-monneron.json
+    fields:
+      - name: s1
+        label: "Section 1 · Projet Monneron."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "← Toutes les réalisations"
+            type: string
+          - name: t2
+            label: "Bordeaux · [Type de travaux à compléter]"
+            type: string
+          - name: t3
+            label: "Projet Monneron."
+            type: string
+      - name: s2
+        label: "Section 2"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: photo1
+            label: "Photo à ajouter · Photo principale du projet"
+            type: image
+      - name: s3
+        label: "Section 3 · [Présentation du projet : la maison, la "
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "[Présentation du projet : la maison, la demande du client, c…"
+            type: string
+          - name: t2
+            label: "[Détails : matériaux, contraintes, choix techniques et décor…"
+            type: string
+          - name: t3
+            label: "Lieu"
+            type: string
+          - name: t4
+            label: "Bordeaux"
+            type: string
+          - name: t5
+            label: "Surface"
+            type: string
+          - name: t6
+            label: "[à compléter]"
+            type: string
+          - name: t7
+            label: "Mission"
+            type: string
+          - name: t8
+            label: "[à compléter]"
+            type: string
+          - name: t9
+            label: "Durée"
+            type: string
+          - name: t10
+            label: "[à compléter]"
+            type: string
+      - name: s4
+        label: "Section 4"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: photo1
+            label: "Photo à ajouter · Photo"
+            type: image
+          - name: photo2
+            label: "Photo à ajouter · Photo"
+            type: image
+          - name: photo3
+            label: "Photo à ajouter · Photo"
+            type: image
+      - name: s5
+        label: "Section 5 · Projet suivant"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Projet suivant"
+            type: string
+          - name: t2
+            label: "Projet Chevreuil →"
+            type: string
+      - name: s6
+        label: "Section 6 · Une maison à rénover ? Parlons-en."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Une maison à rénover ? Parlons-en."
+            type: string
+          - name: t2
+            label: "Parlons de votre projet"
+            type: string
+  - name: projet-saint-saens
+    label: "Page · Projet Saint-Saëns"
+    type: file
+    path: content/projet-saint-saens.json
+    fields:
+      - name: s1
+        label: "Section 1 · Projet Saint-Saëns."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "← Toutes les réalisations"
+            type: string
+          - name: t2
+            label: "Bordeaux · [Type de travaux à compléter]"
+            type: string
+          - name: t3
+            label: "Projet Saint-Saëns."
+            type: string
+      - name: s2
+        label: "Section 2"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: photo1
+            label: "Photo à ajouter · Photo principale du projet"
+            type: image
+      - name: s3
+        label: "Section 3 · [Présentation du projet : la maison, la "
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "[Présentation du projet : la maison, la demande du client, c…"
+            type: string
+          - name: t2
+            label: "[Détails : matériaux, contraintes, choix techniques et décor…"
+            type: string
+          - name: t3
+            label: "Lieu"
+            type: string
+          - name: t4
+            label: "Bordeaux"
+            type: string
+          - name: t5
+            label: "Surface"
+            type: string
+          - name: t6
+            label: "[à compléter]"
+            type: string
+          - name: t7
+            label: "Mission"
+            type: string
+          - name: t8
+            label: "[à compléter]"
+            type: string
+          - name: t9
+            label: "Durée"
+            type: string
+          - name: t10
+            label: "[à compléter]"
+            type: string
+      - name: s4
+        label: "Section 4"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: photo1
+            label: "Photo à ajouter · Photo"
+            type: image
+          - name: photo2
+            label: "Photo à ajouter · Photo"
+            type: image
+          - name: photo3
+            label: "Photo à ajouter · Photo"
+            type: image
+      - name: s5
+        label: "Section 5 · Projet suivant"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Projet suivant"
+            type: string
+          - name: t2
+            label: "Projet Pinsons →"
+            type: string
+      - name: s6
+        label: "Section 6 · Une maison à rénover ? Parlons-en."
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Une maison à rénover ? Parlons-en."
+            type: string
+          - name: t2
+            label: "Parlons de votre projet"
+            type: string

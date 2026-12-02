@@ -1,0 +1,37 @@
+{
+  "s1": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Réalisations",
+    "t2": "Des maisons rendues <span style=\"font-style: italic;\">au bois et à la lumière.</span>",
+    "t3": "Rénovations, agrandissements et aménagements, à Bordeaux et sur le Bassin d’Arcachon.",
+    "t4": "Tous les projets",
+    "t5": "Bassin d’Arcachon",
+    "t6": "Bordeaux"
+  },
+  "s2": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Bassin d’Arcachon",
+    "t2": "Projet Pinsons",
+    "t3": "Bordeaux",
+    "t4": "Projet Monneron",
+    "t5": "Bassin d’Arcachon",
+    "t6": "Projet Chevreuil",
+    "t7": "Bassin d’Arcachon",
+    "t8": "Projet Linots",
+    "t9": "Bordeaux",
+    "t10": "Projet Saint-Saëns",
+    "photo1": "img/pinsons_j_maison.jpg",
+    "photo2": "img/chevreuil_1.jpg",
+    "photo3": "img/linots_hero.jpg",
+    "photo4": "",
+    "photo5": ""
+  },
+  "s3": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Votre maison sera peut-être la prochaine.",
+    "t2": "Parlons de votre projet"
+  }
+}

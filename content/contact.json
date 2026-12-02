@@ -1,0 +1,24 @@
+{
+  "s1": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Contact",
+    "t2": "Parlons de <span style=\"font-style: italic;\">votre projet.</span>",
+    "t3": "Racontez-nous votre maison et vos envies. Nous vous rappelons pour organiser une première visite.",
+    "t4": "Stéphane Chassang · Gérant",
+    "t5": "06 99 48 34 24",
+    "t6": "cabanesferret@gmail.com",
+    "t7": "Instagram · @cabanesferret",
+    "t8": "Secteurs",
+    "t9": "Bassin d’Arcachon · Bordeaux",
+    "t10": "Nom",
+    "t11": "Téléphone",
+    "t12": "E-mail",
+    "t13": "Lieu du projet",
+    "t14": "Type de projet",
+    "t15": "Ampleur du projet",
+    "t16": "Votre projet",
+    "t17": "Vos informations servent uniquement à vous recontacter. [Mention RGPD à compléter]",
+    "t18": "Envoyer"
+  }
+}
