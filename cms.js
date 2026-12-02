@@ -32,6 +32,7 @@
   }
   function poserTexte(el,v){
     if(typeof v!=='string')return;
+    el.style.display=v.trim()===''?'none':'';
     if(/<[a-z]/i.test(v)){var t=document.createElement('template');t.innerHTML=v;nettoieNoeud(t.content);el.innerHTML=t.innerHTML.replace(/(<br>)+$/,'')}
     else el.textContent=v;
     var h=el.getAttribute&&el.getAttribute('href'),x=(el.textContent||'').trim();
