@@ -9,7 +9,7 @@
   "s2": {
     "afficher": true,
     "fond": "",
-    "photo1": "img/pinsons_hero.jpg"
+    "photo1": "img/pinsons_hero_nuit.jpg"
   },
   "s3": {
     "afficher": true,
@@ -47,14 +47,14 @@
     "afficher": true,
     "fond": "",
     "t1": "En façade, de très larges lames de Douglas (300 × 27 mm), laissées brutes : leur teinte se patinera avec le temps.",
-    "photo1": "img/pinsons_nuit_piscine.jpg",
+    "photo1": "img/pinsons_maison_illuminee.jpg",
     "photo2": "img/pinsons_j_jardin.jpg",
     "photo3": "img/pinsons_k_lanternes.jpg",
     "photo4": "img/pinsons_n_chambre.jpg",
     "photo5": "img/pinsons_k_sdb.jpg",
     "photo6": "img/pinsons_k_chambre2.jpg",
     "photo7": "img/pinsons_k_table_basse.jpg",
-    "photo8": "img/pinsons_n_facade.jpg"
+    "photo8": "img/pinsons_maison_illuminee.jpg"
   },
   "s7": {
     "afficher": true,
