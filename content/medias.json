@@ -1,0 +1,43 @@
+{
+  "s1": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Médias",
+    "t2": "Nos maisons, <span style=\"font-style: italic;\">vues par d’autres.</span>",
+    "t3": "Le projet Pinsons a été présenté dans le magazine Maisons & Bois et à la télévision, sur M6."
+  },
+  "s2": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Parutions et reportages",
+    "t2": "Le projet Pinsons",
+    "parutions": [
+      {
+        "type": "Magazine",
+        "media": "Maisons & Bois",
+        "titre": "« Arôme boisé »",
+        "description": "Le magazine consacre un reportage au projet Pinsons, « une réalisation à la fois simple et très haut de gamme ». Article de Vincent Girardet.",
+        "date": "",
+        "lien": "",
+        "bouton": "Lire l’article",
+        "visuel": "img/pinsons_j_maison.jpg"
+      },
+      {
+        "type": "Télévision",
+        "media": "M6",
+        "titre": "Le projet Pinsons à l’écran",
+        "description": "La maison du projet Pinsons a été présentée sur M6.",
+        "date": "",
+        "lien": "",
+        "bouton": "Voir le reportage",
+        "visuel": "img/pinsons_hero_nuit.jpg"
+      }
+    ]
+  },
+  "s3": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Journaliste, producteur ? Parlons-en.",
+    "t2": "Nous contacter"
+  }
+}

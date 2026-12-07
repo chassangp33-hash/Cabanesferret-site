@@ -165,6 +165,9 @@ content:
       - name: menu-qui-suis-je
         label: "Menu · Qui suis-je"
         type: string
+      - name: menu-medias
+        label: "Menu · Médias"
+        type: string
       - name: menu-contact
         label: "Menu · Contact"
         type: string
@@ -197,6 +200,9 @@ content:
         type: string
       - name: pied-qui-suis-je-2
         label: "Pied de page · Qui suis-je"
+        type: string
+      - name: pied-medias-2
+        label: "Pied de page · Médias"
         type: string
       - name: pied-contact-2
         label: "Pied de page · Contact"
@@ -1174,6 +1180,138 @@ content:
           - name: t18
             label: "Envoyer"
             type: string
+  - name: medias
+    label: "Page · Médias"
+    type: file
+    path: content/medias.json
+    fields:
+      - name: s1
+        label: "Section 1 · En-tête"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Petit titre"
+            type: string
+          - name: t2
+            label: "Titre"
+            type: rich-text
+            options:
+              format: html
+              media: false
+          - name: t3
+            label: "Introduction"
+            type: text
+      - name: s2
+        label: "Section 2 · Parutions et reportages"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Petit titre"
+            type: string
+          - name: t2
+            label: "Titre"
+            type: string
+          - name: parutions
+            label: "Parutions (ajoutez-en autant que vous voulez)"
+            type: object
+            list: true
+            fields:
+              - name: type
+                label: "Type"
+                type: select
+                options:
+                  values: [Magazine, Télévision, Presse, Web, Radio, Livre]
+              - name: media
+                label: "Nom du média (ex. Maisons & Bois, M6)"
+                type: string
+              - name: titre
+                label: "Titre"
+                type: string
+              - name: description
+                label: "Description"
+                type: text
+              - name: date
+                label: "Date (ex. Mars 2023)"
+                type: string
+              - name: lien
+                label: "Lien vers l’article ou la vidéo (https://…)"
+                type: string
+              - name: bouton
+                label: "Texte du bouton"
+                type: string
+              - name: visuel
+                label: "Visuel"
+                type: image
+      - name: s3
+        label: "Section 3 · Appel à contacter"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Titre"
+            type: string
+          - name: t2
+            label: "Bouton"
+            type: string
   - name: projet-pinsons
     label: "Page · Projet Pinsons"
     type: file
@@ -2011,6 +2149,69 @@ content:
           - name: photo3
             label: "Photo · La maison sous les pins, avant travaux"
             type: image
+      - name: s7
+        label: "Section 7 · Le projet en plans"
+        type: object
+        fields:
+          - name: afficher
+            label: "Afficher cette section"
+            type: boolean
+          - name: fond
+            label: "Couleur de fond (laisser vide pour garder l’originale)"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Couleur d’origine" }
+                - { value: "#db2c44", label: "Rouge cabane (charte)" }
+                - { value: "#2056ae", label: "Bleu bassin (charte)" }
+                - { value: "#ffffff", label: "Blanc écume (charte)" }
+                - { value: "#f5efe6", label: "Sable (charte)" }
+                - { value: "#14233c", label: "Encre marine (charte)" }
+                - { value: "#4a2f22", label: "Brun (site)" }
+                - { value: "#a94f35", label: "Terre cuite (site)" }
+                - { value: "#4e5756", label: "Gris vert (site)" }
+                - { value: "#f5eedf", label: "Crème (site)" }
+                - { value: "#fbf8f3", label: "Ivoire (site)" }
+                - { value: "#d9c7aa", label: "Lin (site)" }
+          - name: t1
+            label: "Petit titre"
+            type: string
+          - name: t2
+            label: "Titre"
+            type: rich-text
+            options:
+              format: html
+              media: false
+          - name: t3
+            label: "Texte"
+            type: text
+          - name: photo1
+            label: "Grande image (vue 3D)"
+            type: image
+          - name: t4
+            label: "Légende de la grande image"
+            type: string
+          - name: photo2
+            label: "Image avant (façades existantes)"
+            type: image
+          - name: t5
+            label: "Légende avant"
+            type: string
+          - name: photo3
+            label: "Image après (façades du projet)"
+            type: image
+          - name: t6
+            label: "Légende après"
+            type: string
+          - name: photo4
+            label: "Plans"
+            type: image
+          - name: t7
+            label: "Légende des plans"
+            type: string
+          - name: t8
+            label: "Crédit"
+            type: string
       - name: s5
         label: "Section 5 · Projet suivant"
         type: object

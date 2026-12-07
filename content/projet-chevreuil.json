@@ -3,7 +3,7 @@
     "afficher": true,
     "fond": "",
     "t1": "← Toutes les réalisations",
-    "t2": "Bassin d’Arcachon · Projet en cours · [Type de travaux à compléter]",
+    "t2": "Bassin d’Arcachon · Projet en cours · Réhabilitation, agrandissement et piscine",
     "t3": "Projet Chevreuil."
   },
   "s2": {
@@ -15,8 +15,8 @@
   "s3": {
     "afficher": true,
     "fond": "",
-    "t1": "[Présentation du projet : la maison, la demande du client, ce qui a été fait.]",
-    "t2": "[Détails : matériaux, contraintes, choix techniques et décoratifs. Informations à venir.]",
+    "t1": "Une maison de plain-pied sur sous-sol, sur un terrain en pente sous les pins, réhabilitée et agrandie, avec une piscine.",
+    "t2": "Bardage en pin posé à la verticale, menuiseries en bois, toitures en tuiles canal, terrasse et balcon en douglas et pin. Les haies et les arbres en limite de terrain sont conservés ; les arbres abattus pour le chantier seront remplacés.",
     "t3": "Lieu",
     "t4": "Bassin d’Arcachon",
     "t5": "Surface",
@@ -32,6 +32,22 @@
     "photo1": "img/chevreuil_3.jpg",
     "photo2": "img/chevreuil_4.jpg",
     "photo3": "img/chevreuil_1.jpg"
+  },
+  "s7": {
+    "afficher": true,
+    "fond": "",
+    "t1": "Le projet en plans",
+    "t2": "De la maison existante <span style=\"font-style: italic;\">à la future cabane.</span>",
+    "t3": "Les plans du permis de construire montrent la maison avant et après : un agrandissement au centre du terrain, un faîtage rabaissé, des avant-toits en tuiles canal et une terrasse en bois au-dessus de la piscine.",
+    "photo1": "img/chevreuil_projet_3d.jpg",
+    "t4": "Insertion du projet dans son environnement",
+    "photo2": "img/chevreuil_facades_existant.jpg",
+    "t5": "Avant · les façades existantes",
+    "photo3": "img/chevreuil_facades_projet.jpg",
+    "t6": "Après · les façades du projet",
+    "photo4": "img/chevreuil_plans_projet.jpg",
+    "t7": "Plans du sous-sol et du rez-de-chaussée",
+    "t8": "Plans du permis de construire · Le Bris-Rol architectes"
   },
   "s5": {
     "afficher": true,
